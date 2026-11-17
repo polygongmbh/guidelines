@@ -34,9 +34,8 @@ and the ONE doc to read before changing behavior.
   one cohesive change per commit, never bundle unrelated changes or defer commits into one late batch.
 - **Every commit green**: lint + tests clean before each commit, not just at session end.
 - **Conventional Commits** (`feat:`, `fix:`, `test:`, `docs:`, `chore:` …).
-- Keep `README.md` / `docs/` in step with changes to rules, decisions or setup, in the same series.
-  Docs say what the code can't — why, rejected alternatives, external limits — never what it already shows,
-  so a change that alters none of those needs no doc edit.
+- Keep `README.md` / `docs/` in step with changed rules, decisions or setup in the same series —
+  they say what the code can't (why, rejected alternatives, external limits), never what it already shows.
 - **`CHANGELOG.md` is curated, not per-commit**:
   user-observable deltas only, grouped by version, curated at bump time.
 - **Version bumps** (pre-1.0 `0.x`, breaking → minor):

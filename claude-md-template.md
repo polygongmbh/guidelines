@@ -16,8 +16,7 @@ Remove this comment after filling in the content.
 
 # «Project» — «one-line what-it-is»
 
-«2–3 sentences: what it does, the stack,
-and the ONE doc to read before changing behavior.
+«2–3 sentences: what it does and the stack.»
 
 ## Commands
 
@@ -75,10 +74,11 @@ Each with a one-line why.»
 ## Extended docs   ← UNIVERSAL convention
 
 - A checkable rule earns a test, a type or a gate that enforces it, and keeps its sentence for the why.
-- Docs carry foundations and leave to the code what it answers faster;
-  this file names only the one doc to read first — each doc's scope line says what it owns.
-- Docs and comments describe the current state on its own terms, without history;
-  a removal is documented beyond its commit message only when it is likely to be reintroduced.
+- Docs hold what stays relevant beyond the current code — foundations, external limits, the why behind a direction —
+  and leave to the code what it answers faster.
+  Each doc's scope line says what it owns, so this file names a doc only where one of its rules depends on it.
+- Comments describe the current state on its own terms; history stays in commit messages,
+  and a removal reaches a doc only when it is likely to be reintroduced.
 - **One fact, one home**: each topic owned by exactly one doc;
   narrative docs (history, status, plans) link into it, never restate it.
 - **Delete plan docs once shipped** — don't leave a stale third copy.

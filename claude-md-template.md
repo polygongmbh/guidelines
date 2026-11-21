@@ -72,7 +72,9 @@ Each with a one-line why.»
 ## Extended docs   ← UNIVERSAL convention
 
 - A checkable rule earns a test, a type or a gate that enforces it, and keeps its sentence for the why.
-- Docs hold cross-cutting rules and references; a why or an external limit sits beside the code it shapes.
+- Docs hold only what future implementers need across several places in the code;
+  what has one place in the code is documented there,
+  and what carries no weight for a future decision goes to `docs/archive/` or is cut.
   Each doc's scope line says what it owns, so this file names a doc only where one of its rules depends on it.
 - Comments describe the current state on its own terms; history stays in commit messages,
   and a removal reaches a doc only when it is likely to be reintroduced.

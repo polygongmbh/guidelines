@@ -35,7 +35,7 @@ and the ONE doc to read before changing behavior.
 - **Every commit green**: lint + tests clean before each commit, not just at session end.
 - **Conventional Commits** (`feat:`, `fix:`, `test:`, `docs:`, `chore:` …).
 - Keep `README.md` / `docs/` in step with changed rules, decisions or setup in the same series —
-  they say what the code can't (why, rejected alternatives, external limits), never what it already shows.
+  they say what the code can't (why, external limits), never what it already shows.
 - **`CHANGELOG.md` is curated, not per-commit**:
   user-observable deltas only, grouped by version, curated at bump time.
 - **Version bumps** (pre-1.0 `0.x`, breaking → minor):
@@ -70,11 +70,15 @@ A map, not a manual — depth lives in docs/.»
 ## Invariants   ← «FILL AS DECISIONS LAND»
 
 «Rules a well-meaning refactor would break.
-Each with a one-line why + a `docs/` pointer where relevant.»
+Each with a one-line why.»
 
 ## Extended docs   ← UNIVERSAL convention
 
-- Decisions, rationale, and major turning points live in `docs/`, not inline; this file points.
+- A checkable rule earns a test, a type or a gate that enforces it, and keeps its sentence for the why.
+- Docs carry foundations and leave to the code what it answers faster;
+  this file names only the one doc to read first — each doc's scope line says what it owns.
+- Docs and comments describe the current state on its own terms, without history;
+  a removal is documented beyond its commit message only when it is likely to be reintroduced.
 - **One fact, one home**: each topic owned by exactly one doc;
   narrative docs (history, status, plans) link into it, never restate it.
 - **Delete plan docs once shipped** — don't leave a stale third copy.

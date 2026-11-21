@@ -78,8 +78,7 @@ Each with a one-line why.»
   Each doc's scope line says what it owns, so this file names a doc only where one of its rules depends on it.
 - Comments describe the current state on its own terms; history stays in commit messages,
   and a removal reaches a doc only when it is likely to be reintroduced.
-- **One fact, one home**: each topic owned by exactly one doc;
-  narrative docs (history, status, plans) link into it, never restate it.
-- **Delete plan docs once shipped** — don't leave a stale third copy.
+- **One fact, one home**: each topic owned by exactly one doc.
+- Plans go to `docs/plans/`, link into the docs they change rather than restating them, and are deleted once shipped.
 - Before editing any `.md` file, read its first three lines — heading, scope, neighbors — keep them true in the same edit,
   put what the scope excludes where the neighbors point, and keep file-describing prose to those lines.

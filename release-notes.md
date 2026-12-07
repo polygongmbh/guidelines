@@ -34,6 +34,5 @@ refinements never get a bullet of their own, at most one compressed closing bull
 - A major breaks with what came before for good:
   a storage format that cannot be read back, a platform version left behind, a new way the app reaches the user.
 - A minor adds something the user can newly do: a feature, a screen, a mode.
-- A patch refines what is there
-- Every upload is its own version; a fix after an upload is the next patch.
-- A version leaves out a zero patch (2.8, not 2.8.0), the same everywhere it is written.
+- A patch refines what was there, however many users meet it.
+- Every upload is its own version, written without a zero patch (2.8, not 2.8.0).

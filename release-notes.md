@@ -36,3 +36,4 @@ refinements never get a bullet of their own, at most one compressed closing bull
 - A minor adds something the user can newly do: a feature, a screen, a mode.
 - A patch refines what is there
 - Every upload is its own version; a fix after an upload is the next patch.
+- A version leaves out a zero patch (2.8, not 2.8.0), the same everywhere it is written.

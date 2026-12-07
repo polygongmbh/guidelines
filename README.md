@@ -11,7 +11,8 @@ start from a shared seed and layer topic-specific fragments on top.
 | File | Purpose |
 | --- | --- |
 | [`claude-md-template.md`](claude-md-template.md) | Seed CLAUDE.md for a brand-new project — universal blocks copy verbatim, `«bracketed»` blocks get filled from real code. |
-| [`ts.md`](ts.md) | TypeScript-specific guideline fragment (shell, workflow, changelog, code standards). |
+| [`ts.md`](ts.md) | TypeScript-specific guideline fragment (shell, workflow, code standards). |
+| [`release-notes.md`](release-notes.md) | For a project that ships versions: changelog entries, the store's "What's New", version numbers. |
 | [`CLAUDE.md`](CLAUDE.md) | Governs work **inside this repo** |
 
 ## Using a template

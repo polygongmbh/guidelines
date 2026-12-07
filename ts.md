@@ -19,11 +19,6 @@
 
 When the user says `squash`, inspect recent unpushed commits and suggest sensible squashes for fixups or tightly related follow-ups; list candidates with original and target messages before executing anything.
 
-### Changelog
-- Keep `CHANGELOG.md` updated; add user-visible changes to `## [Unreleased]` as you go
-- Use `### Added` for new capabilities, `### Changed` for enhancements and changes, `### Fixed` for regressions; omit subheadings when fewer than 4 bullets in a version
-- Do not add entries for minor/internal-only changes
-
 ### Logging and Toasts
 - Use `console.warn`/`console.error` for actionable issues
 - New user-facing features must include debug logs enabled by default in dev builds

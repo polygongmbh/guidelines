@@ -34,9 +34,8 @@ Remove this comment after filling in the content.
 - **Conventional Commits** (`feat:`, `fix:`, `test:`, `docs:`, `chore:` …).
 - Keep `README.md` / `docs/` in step with changed rules or setup in the same series.
 - **`CHANGELOG.md` is curated, not per-commit**:
-  user-observable deltas only, grouped by version, curated at bump time.
-- **Version bumps** (pre-1.0 `0.x`, breaking → minor):
-  propose after a major change or once small ones pile up; never bump silently mid-feature.
+  user-observable deltas only, under `## Unreleased` as the work lands, reviewed at the cut.
+- **Version bumps**: propose after a major change or once small ones pile up; never bump silently mid-feature.
 
 ## Code standards   ← UNIVERSAL
 

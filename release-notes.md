@@ -24,8 +24,9 @@ Then rewrite this header paragraph.
 - Strike every line a user would not miss; when the owner strikes one, sharpen this rule.
 
 ### The store's "What's New"
-At each release it is handed to the owner to paste, never kept in the repo:
-a few short bullets in each language the store page has, each on its own line starting with "• ",
+Where the release pipeline fills the store, a per-release file holds it, rewritten at each cut;
+elsewhere it is handed to the owner to paste at each release.
+It is a few short bullets in each language the store page has, each on its own line starting with "• ",
 one per new thing the version brings;
 refinements never get a bullet of their own, at most one compressed closing bullet such as "• Smaller touches to reminders and the trees.".
 

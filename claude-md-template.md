@@ -31,7 +31,8 @@ Remove this comment after filling in the content.
 - **Commit incrementally and atomically** —
   one cohesive change per commit, never bundle unrelated changes or defer commits into one late batch.
 - **Every commit green**: lint + tests clean before each commit, not just at session end.
-- **Conventional Commits** (`feat:`, `fix:`, `test:`, `docs:`, `chore:` …).
+- **Conventional Commits** (`feat:`, `fix:`, `test:`, `docs:`, `chore:` …):
+  `feat`/`fix` only for what the product's users see; release tooling, CI and scripts are `build:`, `ci:` or `chore:`.
 - Keep `README.md` / `docs/` in step with changed rules or setup in the same series.
 - **`CHANGELOG.md` is curated, not per-commit**:
   user-observable deltas only, under `## Unreleased` as the work lands, reviewed at the cut.

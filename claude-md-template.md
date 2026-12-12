@@ -31,6 +31,9 @@ Remove this comment after filling in the content.
 - **Commit incrementally and atomically** —
   one cohesive change per commit, never bundle unrelated changes or defer commits into one late batch.
 - **Every commit green**: lint + tests clean before each commit, not just at session end.
+- **A feature chain lands as a merge**: rebase its branch onto the target, then `git merge --no-ff`
+  with a Conventional Commit subject that sums the feature; single fixes stay linear,
+  so `git log --first-parent` reads as the feature list.
 - **Conventional Commits** (`feat:`, `fix:`, `test:`, `docs:`, `chore:` …):
   `feat`/`fix` only for what the product's users see; release tooling, CI and scripts are `build:`, `ci:` or `chore:`.
 - Keep `README.md` / `docs/` in step with changed rules or setup in the same series.

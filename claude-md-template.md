@@ -31,6 +31,9 @@ Remove this comment after filling in the content.
 - **Commit incrementally and atomically** —
   one cohesive change per commit, never bundle unrelated changes or defer commits into one late batch.
 - **Every commit green**: lint + tests clean before each commit, not just at session end.
+- **Commit on the fast gate, build behind it**: once lint and the fast tests are green, commit and go on with the next step
+  while the slow builds run in the background; a red build's fix is amended into its commit, or folded in as a fixup once later commits sit on top —
+  work left uncommitted through a long build is work other agents must dodge or may clobber.
 - **A feature chain lands as a merge**: rebase its branch onto the target, then `git merge --no-ff`
   with a Conventional Commit subject that sums the feature; single fixes stay linear,
   so `git log --first-parent` reads as the feature list.

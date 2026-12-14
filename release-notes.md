@@ -12,7 +12,8 @@ Then rewrite this header paragraph.
 - Each version opens with a `Summary:` line, and a `Zusammenfassung:` line where the app speaks German:
   the version in one sentence, in the user's words.
 - An entry names something new: a feature, a screen, a mode.
-  A refinement of what was there stays in its commit message — wording, layout, look, a setting, a fallback, a polish.
+  A refinement of what was there stays in its commit message — wording, layout, look, a setting, a fallback, a polish,
+  and a new place for what the app already did.
   A fix gets a line only where the user saw something break: a crash, lost data, a screen that would not open.
   A release where nothing clears this bar gets one short line per screen the user sees changed.
 - Tooling, CI and docs never appear.
@@ -28,7 +29,7 @@ Where the release pipeline fills the store, a per-release file holds it, rewritt
 elsewhere it is handed to the owner to paste at each release.
 It is a few short bullets in each language the store page has, each on its own line starting with "• ",
 one per new thing the version brings;
-refinements never get a bullet of their own, at most one compressed closing bullet such as "• Smaller touches to reminders and the trees.".
+refinements get no bullet, not even a closing "Smaller touches to …".
 
 ### Version numbers
 - A major breaks with what came before for good:

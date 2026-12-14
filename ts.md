@@ -11,7 +11,6 @@
 ## Workflow
 
 - Before any larger change (major feature, cross-view UI change, broad refactor, or release prep), run `git pull --rebase --autostash` and warn if there are multiple unrelated changed files.
-- Use Conventional Commits: `feat:`, `fix:`, `enhance:`, `refactor:`, `test:`, `docs:`, `chore:`
 - After each self-contained change, commit — for multi-step tasks **and especially big refactors**, commit incrementally at each natural checkpoint (e.g. "store field added", "consumers switched", "Index unwound", "tests updated") rather than batching everything into a single end-of-task commit
 - Prefer `git commit -m "..." <explicit file list>` over `git add ...` + `git commit`
 - After finishing work, concisely report added/removed line counts split into production code, test code, and other changes (e.g. documentation or build files).

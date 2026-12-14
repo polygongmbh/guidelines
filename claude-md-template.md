@@ -37,11 +37,12 @@ Remove this comment after filling in the content.
 - **A feature chain lands as a merge**: rebase its branch onto the target, then `git merge --no-ff`
   with a Conventional Commit subject that sums the feature; single fixes stay linear,
   so `git log --first-parent` reads as the feature list.
-- **Conventional Commits** (`feat:`, `enhance:`, `fix:`, `refactor:`, `test:`, `docs:`, `chore:` …):
+- **Conventional Commits** (`feat:`, `enhance:`, `fix:`, `refactor:`, `test:`, `docs:`, `build:`, `chore:`):
   `feat` adds what users didn't have, `enhance` improves what they already have
   (a refinement of something not yet released stays `feat`), `fix` mends what was broken;
   those three only for what the product's users see — product code not yet shown to them is still `feat`/`fix`, never `chore`;
-  release tooling, CI and scripts are `build:`, `ci:` or `chore:`.
+  `build:` is what can change the app that ships — project, dependencies, CI, release scripts;
+  `chore:` what can't — release commits, repo housekeeping, tool settings.
 - Keep `README.md` / `docs/` in step with changed rules or setup in the same series.
 - **`CHANGELOG.md` is curated, not per-commit**:
   user-observable deltas only, under `## Unreleased` as the work lands, reviewed at the cut.
